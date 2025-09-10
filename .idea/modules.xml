@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/../TwoActorsBot/.idea/TwoActorsBot.iml" filepath="$PROJECT_DIR$/../TwoActorsBot/.idea/TwoActorsBot.iml" />
+      <module fileurl="file://$PROJECT_DIR$/../wb_l0/wbOrderSaver/.idea/wbOrderSaver.iml" filepath="$PROJECT_DIR$/../wb_l0/wbOrderSaver/.idea/wbOrderSaver.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/wb_l1.iml" filepath="$PROJECT_DIR$/.idea/wb_l1.iml" />
+    </modules>
+  </component>
+</project>
